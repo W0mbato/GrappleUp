@@ -1,0 +1,94 @@
+{
+    "blocks": [
+        {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 300,
+            "y": 600,
+            "link": 1,
+            "state": "unflipped"
+        },
+		{
+			"type": "block",
+			"name": "grap",
+			"x": 500,
+			"y": 200,
+			"link": 0,
+			"state": "wall"
+		},
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 800,
+            "y": 450,
+            "link": 1,
+            "state": "closed_door"
+        },
+        {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 1000,
+            "y": 450,
+            "link": 2,
+            "state": "unflipped"
+        },
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 1300,
+            "y": 450,
+            "link": 2,
+            "state": "closed_door"
+        },
+        {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 1700,
+            "y": 700,
+            "link": 3,
+            "state": "unflipped"
+        },
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 2100,
+            "y": 450,
+            "link": 3,
+            "state": "closed_door"
+        },
+                {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 2300,
+            "y": 450,
+            "link": 4,
+            "state": "unflipped"
+        },
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 2600,
+            "y": 450,
+            "link": 4,
+            "state": "closed_door"
+        },
+        {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 3000,
+            "y": 450,
+            "link": 5,
+            "state": "unflipped"
+        },
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 3300,
+            "y": 450,
+            "link": 5,
+            "state": "closed_door"
+        }
+
+        
+    ]
+}

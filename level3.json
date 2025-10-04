@@ -1,0 +1,14 @@
+{
+    "blocks": [
+		{
+		    "type": "block",
+		    "name": "win",
+		    "x": 10,
+		    "y": 10,
+		    "link": 0,
+		    "state": "nothing"
+		}
+
+        
+    ]
+}

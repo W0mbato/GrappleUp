@@ -1,0 +1,103 @@
+{
+    "blocks": [
+		{
+		    "type": "block",
+		    "name": "grap",
+		    "x": 200,
+		    "y": 200,
+		    "link": 0,
+		    "state": "nothing"
+		},
+        {
+            "type": "block",
+            "name": "circle_lever",
+            "x": 300,
+            "y": 300,
+            "link": 1,
+            "state": "unflipped"
+        },
+        {
+            "type": "block",
+            "name": "circle_door",
+            "x": 500,
+            "y": 450,
+            "link": 1,
+            "state": "closed_door"
+        },
+		{
+		    "type": "block",
+		    "name": "grap",
+		    "x": 600,
+		    "y": 200,
+		    "link": 0,
+		    "state": "nothing"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_lever",
+		    "x": 700,
+		    "y": 300,
+		    "link": 2,
+		    "state": "unflipped"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_door",
+		    "x": 900,
+		    "y": 450,
+		    "link": 2,
+		    "state": "closed_door"
+		},
+		{
+		    "type": "block",
+		    "name": "grap",
+		    "x": 1000,
+		    "y": 200,
+		    "link": 0,
+		    "state": "nothing"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_lever",
+		    "x": 1100,
+		    "y": 300,
+		    "link": 3,
+		    "state": "unflipped"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_door",
+		    "x": 1300,
+		    "y": 450,
+		    "link": 3,
+		    "state": "closed_door"
+		},
+		{
+		    "type": "block",
+		    "name": "grap",
+		    "x": 1400,
+		    "y": 200,
+		    "link": 0,
+		    "state": "nothing"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_lever",
+		    "x": 1500,
+		    "y": 300,
+		    "link": 4,
+		    "state": "unflipped"
+		},
+		{
+		    "type": "block",
+		    "name": "circle_door",
+		    "x": 1700,
+		    "y": 450,
+		    "link": 4,
+		    "state": "closed_door"
+		}
+
+		
+        
+    ]
+}
